@@ -1,675 +1,988 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Edson Kanou — Platform Engineer & Ingénieur DevOps chez BNP Paribas. Architecture Kubernetes/OpenShift (HyperShift), Apache Airflow, GitOps (ArgoCD), IaC (Terraform, Ansible) et agents IA RAG."
+    />
+    <title>Edson Kanou — Platform &amp; DevOps Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-    <title>Data Engineer | Edson</title>
   </head>
   <body>
-    <nav>
-      <div class="nav__bar">
-        <a href="#"><span class="logo nav__logo">E</span> Edson</a>
-        <div class="nav__menu__btn" id="menu-btn">
-          <i class="ri-menu-3-line"></i>
-        </div>
-      </div>
-      <ul class="nav__links" id="nav-links">
-        <li><a href="#home">Accueil</a></li>
-        <li><a href="#about">À propos</a></li>
-        <li><a href="#portfolio">Projets</a></li>
-        <li><a href="#technologies">Technologies</a></li>
-        <li><a href="#Parcours">Parcours</a></li>
+    <a class="skip-link" href="#main-content">Aller au contenu principal</a>
 
-        <li><a href="#contact" class="btn">Contacts</a></li>
-      </ul>
-      <a href="#contact" class="btn btn__large">Contact</a>
-    </nav>
-    <header class="section__container header__container" id="home">
-      <div class="header__image">
-        <img src="assets/about..jpg" alt="header" />
-      </div>
-      <div class="header__content">
-        <div>
-          <h1>Edson <br /> <span class="typing-text"></span> </h1>
-        </div>
-        <p class="section__description">
-          DataOps / Software Engineer Python, actuellement en CDI chez BNP Paribas, avec plus de 2 ans d’expérience
-          sur des projets d’automatisation, d’intégration et d’orchestration de workloads data.
-          Spécialisé dans le développement de services backend Python (FastAPI, Flask)
-          et la conception de pipelines fiables avec Apache Airflow, Kafka et Elasticsearch,
-          au sein d’environnements cloud (AWS, Confluent Cloud).
-        </p>
+    <!-- Navigation -->
+    <header class="site-header">
+      <nav class="nav container" aria-label="Navigation principale">
+        <a href="#home" class="nav__brand">
+          <span class="nav__monogram" aria-hidden="true">EK</span>
+          <span class="nav__name">Edson Kanou</span>
+        </a>
 
-        <div class="header__btn">
-          <a href="mailto:edsonkanou55@gmail.com" class="btn">Engagez-moi</a>
-        </div>
+        <button
+          type="button"
+          class="nav__toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          aria-label="Ouvrir le menu de navigation"
+        >
+          <svg
+            class="icon-menu"
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+          <svg
+            class="icon-close"
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
 
-        <div class="contact__socials">
-          <a href="mailto:edsonkanou55@gmail.com" target="_blank"><i class="ri-mail-line"></i></a> 
-          <a href="https://www.linkedin.com/in/edson-kanou/" target="_blank"><i class="ri-linkedin-fill"></i></a>
-          <a href="https://x.com/kanouedson237" target="_blank"><i class="ri-twitter-x-line"></i></a> 
-          <a href="https://www.youtube.com/@easycode-edson" target="_blank"><i class="ri-youtube-fill"></i></a>
-          <a href="https://github.com/EdsonKanou" target="_blank"><i class="ri-github-fill"></i></a> 
-          <a href="#" target="_blank"><i class="ri-global-line"></i></a> 
-          
+        <div class="nav__menu" id="nav-menu">
+          <ul class="nav__links">
+            <li><a href="#about">Profil</a></li>
+            <li><a href="#projects">Projets</a></li>
+            <li><a href="#technologies">Stack</a></li>
+            <li><a href="#parcours">Parcours</a></li>
+            <li><a href="#community">Communauté</a></li>
+            <li><a href="#formation">Formation</a></li>
+          </ul>
+          <div class="nav__actions">
+            <a
+              href="assets/Edson_Kanou_CV.pdf"
+              class="btn btn--ghost btn--sm"
+              download="Edson_Kanou_CV.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              CV
+            </a>
+            <a href="#contact" class="btn btn--primary btn--sm">Contact</a>
+          </div>
         </div>
-      </div>
+      </nav>
     </header>
 
-    <section class="section__container about__container" id="about">
-      <div class="about__image">
-        <img src="assets/bg.png" alt="bg" class="about__bg-1" />
-        <img src="assets/bg.png" alt="bg" class="about__bg-2" />
-        <img src="assets/about.jpg" alt="about" class="about__img" />
-      </div>
-      <div class="about__content">
-        <h2 class="section__header">À propos de moi</h2>
-        <p class="section__description">
-          DataOps Engineer et Software Engineer Python avec plus de 2 ans d’expérience,
-          j’évolue dans des environnements Agile/Scrum et je contribue à des projets data
-          stratégiques en contexte bancaire, notamment chez BNP Paribas.
-          Mon travail se concentre sur l’orchestration de workflows data avec Apache Airflow,
-          le développement de services backend Python (FastAPI, Flask), sur des pipelines robuste et l’intégration
-          applicative via APIs REST.
-        </p>
-        <div class="about__btn">
-          <a href="assets/Edson_Kanou_DataEngOps.pdf" class="btn" download="Edson_Kanou_DataEngOps.pdf"  target="_blank" rel="noopener noreferrer">Téléchargez mon CV</a>
-          <!-- <a href="assets/Dossier_Edson-Kanou-DataEngOps.pdf" class="btn" download="Dossier_Edson-Kanou-DataEngOps.pdf"  target="_blank" rel="noopener noreferrer">Mon dossier de compétences</a> -->
-        </div>
-        
-      </div>
-    </section>
-
-
-
-
-
-
-    <section class="portfolio" id="portfolio">
-      <div class="container">
-        <h2 class="section__title">Mes réalisations phares</h2>
-        
-        <div class="portfolio__intro">
-          <p class="portfolio__description">
-          Découvrez une sélection de projets marquants illustrant mon expertise en data engineering, développement backend et traitement de données à grande échelle. 
-          Chaque réalisation reflète ma capacité à concevoir des solutions robustes, performantes et adaptées aux besoins métier.
-          Explorez ci-dessous quelques exemples concrets de mon travail.
-          </p>
-        </div>
-        
-        <div class="portfolio__stats">
-          <div class="stat__card">
-            <div class="stat__number">7+</div>
-            <div class="stat__label">Projets livrés</div>
-            <div class="stat__icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+    <main id="main-content">
+      <!-- Hero Section -->
+      <section class="hero section" id="home">
+        <div class="container hero__grid">
+          <div class="hero__content">
+            <div class="status-pill">
+              <span class="status-pill__dot" aria-hidden="true"></span>
+              <span>CDI · BNP Paribas — Platform &amp; DevOps Engineer</span>
             </div>
-          </div>
-          
-          <div class="stat__card">
-            <div class="stat__number">10+</div>
-            <div class="stat__label">Clients satisfaits</div>
-            <div class="stat__icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+
+            <h1 class="hero__title">
+              Edson Kanou
+              <span class="hero__subtitle">Platform Engineering, Automatisation &amp; GitOps</span>
+            </h1>
+
+            <p class="hero__lead">
+              Ingénieur Platform &amp; DevOps chez <strong>BNP Paribas</strong>. Je conçois et opère une plateforme Kubernetes / OpenShift (<strong>HyperShift</strong>) en self-service : orchestration <strong>Apache Airflow</strong>, exécution <strong>Ansible/AAP</strong>, déploiement <strong>ArgoCD</strong>, IaC <strong>Terraform</strong> et conception d’un agent <strong>IA RAG</strong> sur la documentation technique.
+            </p>
+
+            <div class="hero__cta">
+              <a href="mailto:edsonkanou55@gmail.com" class="btn btn--primary">
+                Me contacter
+              </a>
+              <a
+                href="assets/Edson_Kanou_CV.pdf"
+                class="btn btn--secondary"
+                download="Edson_Kanou_CV.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Télécharger le CV
+              </a>
             </div>
-          </div>
-          
-          <div class="stat__card">
-            <div class="stat__number">Plusieurs</div>
-            <div class="stat__label">Retours positifs</div>
-            <div class="stat__icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"></path></svg>
-            </div>
-          </div>
-        </div>
-        
-        <div class="portfolio__filters">
-          <button class="filter__btn active" data-filter="all">Tous les projets</button>
-          <button class="filter__btn" data-filter="pipeline">Data engineer</button>
-          <button class="filter__btn" data-filter="analyse">Business Intelligence</button>
-          <button class="filter__btn" data-filter="dev">Devops</button>
-        </div>
-        
-        <div class="portfolio__grid">
-          <!-- Projets à titre d'exemple - à remplacer par vos véritables projets -->
-          <div class="portfolio__card" data-category="pipeline">
-            <img src="assets/Projet/project-1.jpg" alt="Projet E-commerce" />
-            <div class="card__overlay">
-              <h3 class="card__title"> pipeline de données Temps Réel</h3>
-              <p class="card__description">Surveillance et Visualisation des Données CSV avec Kafka et la Stack ELK ! 🚀</p>
-              <a href="https://www.linkedin.com/posts/edson-kanou_kafka-logbeats-elasticsearch-activity-7274505475168100352-xl7B?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEGhSVcB4Z1jujosNH__MJaURmE7Osp59AE" class="card__link" target="_blank" rel="noopener noreferrer">Voir le projet</a>
-            </div>
-          </div>
-          
-          <div class="portfolio__card" data-category="pipeline">
-            <img src="assets/Projet/pipeline1.gif" alt="Projet Application bancaire" />
-            <div class="card__overlay">
-              <h3 class="card__title">pipeline de Données en Steam</h3>
-              <p class="card__description">🎯 De Flume à Power BI via kafka ,spark et cassandra : un pipeline simple et efficace pour des données en temps réel 🚀</p>
-              <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/posts/edson-kanou_pipeline-activity-7287749940603187201-Ic6B?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEGhSVcB4Z1jujosNH__MJaURmE7Osp59AE" class="card__link">Voir le projet</a>
-            </div>
-          </div>
-          
-          <div class="portfolio__card" data-category="pipeline">
-            <img src="assets/Projet/pipeline2.gif" alt="Application Fitness" />
-            <div class="card__overlay">
-              <h3 class="card__title">Pipeline de Données en Stream</h3>
-              <p class="card__description">🚀 De Kafka à S3 via Confluent et Databricks : Pipeline de Données en Temps Réel pour la Visualisation avec Athena et Power BI 🌟.</p>
-              <a href="https://www.linkedin.com/posts/edson-kanou_dataengineering-realtimeanalytics-kafka-activity-7280977484467122176-r0mK?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEGhSVcB4Z1jujosNH__MJaURmE7Osp59AE" class="card__link" target="_blank" rel="noopener noreferrer">Voir le projet</a>
-            </div>
-          </div>
-        
-          <div class="portfolio__card" data-category="analyse">
-            <img src="assets/Projet/BI.jpeg" alt="Projet E-commerce" />
-            <div class="card__overlay">
-              <h3 class="card__title">Business Intelligence <br>        </h3>
-              <p class="card__description">🚀 Power Query, Modélisation & Power BI : De la Donnée Brute à l'Insight ! 📊✨</p>
-              <a href="https://www.linkedin.com/posts/edson-kanou_powerquery-powerbi-datamodeling-activity-7300222794301136898-YBVx?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEGhSVcB4Z1jujosNH__MJaURmE7Osp59AE" class="card__link" target="_blank" rel="noopener noreferrer">Voir le projet</a>
-            </div>
-          </div>
-        
-          <div class="portfolio__card" data-category="pipeline">
-            <img src="assets/Projet/pipelinesArchitectureSnowflake.gif" alt="Projet E-commerce" />
-            <div class="card__overlay">
-              <h3 class="card__title">Pipeline de Données en bash</h3>
-              <p class="card__description">🚀 Découvrez mon nouveau pipeline totalement gratuit ! : Pipeline de Données Météorologiques avec OpenWeather, Python, Kafka, Snowflake et Power BI ! 🌦️
-                .</p>
-              <a href="https://www.linkedin.com/posts/edson-kanou_pipeline-snowconfp-activity-7304854897999409152-6bjK?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEGhSVcB4Z1jujosNH__MJaURmE7Osp59AE" class="card__link" target="_blank" rel="noopener noreferrer">Voir le projet</a>
-            </div>
-          </div>
-        
-          <div class="portfolio__card" data-category="dev">
-            <img src="assets/Projet/git.png" alt="Projet E-commerce" />
-            <div class="card__overlay">
-              <h3 class="card__title">Mes projets </h3>
-              <p class="card__description">vue d'ensemble sur github .</p>
-              <a href="https://github.com/EdsonKanou" class="card__link" target="_blank" rel="noopener noreferrer">Voir le projet</a>
-            </div>
-          </div>
-        </div>
 
-        </div>
-        
-        <h3 class="technologies__title" id="technologies">Technologies maîtrisées</h3>
-        <div class="portfolio__grid2">
-          <div class="portfolio__card2" data-message="Apache kafka">
-            <img src="https://developers.redhat.com/blog/wp-content/uploads/2018/05/kafka-logo-tall.png"/>
-          </div>
-
-          <div class="portfolio__card2" data-message="Elasticsearch">
-            <img src="https://managedserver.it/wp-content/uploads/2019/05/Elasticsearch-Logo.png" alt="Figma" />
-          </div>
-
-          <div class="portfolio__card2" data-message="logstash">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE59Oq-9vLhB7DtHh4i2lffg09to5ZmsxXKQ&s" alt="Figma" />
-          </div>
-
-          <div class="portfolio__card2" data-message="Kibana">
-            <img src="https://miro.medium.com/v2/resize:fit:1118/1*HW_x9ZvIbUkyaqHstsB1ig.png" alt="Figma" />
-          </div>
-
-          <div class="portfolio__card2" data-message="SQL">
-            <img src="https://logowik.com/content/uploads/images/azure-sql-database6354.jpg" alt="Figma" />
-          </div>
-
-          <div class="portfolio__card2" data-message="python">
-            <img src="https://logos-world.net/wp-content/uploads/2021/10/Python-Symbol.png" alt="Figma" />
-          </div>
-        
-          <div class="portfolio__card2" data-message="apache flume">
-            <img src="https://blog.ippon.fr/content/images/2015/06/flume-logo1.png" alt="JavaScript" />
-          </div>
-          
-          <div class="portfolio__card2" data-message="snowflake">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmslK3h06O9gwB0aO_u09UTyf7gnTZMAp6jg&s" alt="React" />
-          </div>
-          
-          <div class="portfolio__card2" data-message="Databrick">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/6/63/Databricks_Logo.png" alt="Node.js" />
-          </div>
-          
-          <div class="portfolio__card2" data-message="Power Bi">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTki2Pd1tgavIzKIifRSRqD_5EMXnvPwL2Tdg&s" alt="Figma" />
-          </div>
-
-          <div class="portfolio__card2" data-message="Docker">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJl4fp0SkQbTPU5ZxVl6AKWYuKCwM0gIhNtQ&s" alt="Figma" />
-          </div>
-
-          <div class="portfolio__card2" data-message="Kubernetes">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa0H9STr-gl-bWHZ8jVK2CZdNjWxsNn7BJNA7VWkDDI73r-_7FqD6EBi_2Z6bdG-zSlFA&usqp=CAU" alt="Figma" />
-          </div>
-
-          <div class="portfolio__card2" data-message="django">
-            <img src="https://1000marcas.net/wp-content/uploads/2021/06/Django-Logo.png" alt="Figma" />
-          </div>
-
-          
-          <div class="portfolio__card2" data-message="AWS">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2xQcwKitRgXfqdi34DYlocPSEXD2G2zZipg&s" alt="Figma" />
-          </div>
-
-          <div class="portfolio__card2" data-message="Apache spark">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Apache_Spark_logo.svg/1200px-Apache_Spark_logo.svg.png" alt="Figma" />
-          </div>
-
-          <div class="portfolio__card2" data-message="Confluent">
-            <img src="https://digital.orange-business.com/sites/default/files/styles/partenaire_190_x_190/public/2022-02/Confluent%20Logo.png.webp?itok=X_eNhaUM" alt="Figma" />
-          </div>
-
-          <div class="portfolio__card2" data-message="Fast API">
-            <img src="https://miro.medium.com/v2/resize:fit:1023/1*du7p50wS_fIsaC_lR18qsg.png" alt="Fast API" />
-          </div>
-
-          <div class="portfolio__card2" data-message="Flask">
-            <img src="https://cdn.freebiesupply.com/logos/large/2x/flask-logo-png-transparent.png" alt="Flask" />
-          </div>
-
-          <div class="portfolio__card2" data-message="Jenkins">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-xxUGtIiKKym7sK95GyeRg7wWBHKO_p3aQw&s" alt="Jenkins" />
-          </div>
-
-          <div class="portfolio__card2" data-message="apache airflow">
-            <img src="https://assets.streamlinehq.com/image/private/w_300,h_300,ar_1/f_auto/v1/icons/1/airflow-oqzgxxooekbjiyxdmx7z6.png/airflow-dj209lh3ezbv8120d2b92b.png?_a=DATAg1AAZAA0" alt="apache airflow" />
-          </div>
-
-          <div class="portfolio__card2" data-message="shell">
-            <img src="https://vardanrajora.com/wp-content/uploads/2023/09/shell_scripting-e1696068766593.png" alt="shell" />
-          </div>
-
-          <div class="portfolio__card2" data-message="Gitlab">
-            <img src="https://images.icon-icons.com/2415/PNG/512/gitlab_original_wordmark_logo_icon_146504.png" alt="Gitlab" />
-          </div>
-
-          <div class="portfolio__card2" data-message="dbt">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzGOvuMEIpPS1EVokKX5TEuAaY6wWw38CSjg&s" alt="Figma" />
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-       
-
-
-    <section class="section__container parcours__container" id="Parcours">
-      <h2 class="section__header">Mon parcours professionnel</h2>
-      <p class="section__description">
-        Mon expérience professionnelle reflète mon engagement envers l'innovation et le développement technique. Chaque étape de mon parcours m'a permis d'acquérir des compétences complémentaires et de relever des défis passionnants.
-      </p>
-      <br>
-      <br>
-      <br>
-      <div class="timeline">
-        <div class="timeline__item">
-          <div class="timeline__date">
-            <span class="year">2025</span>
-            <span class="month">Avril</span>
-            <span class="current">Poste actuel</span>
-          </div>
-          <div class="timeline__content">
-            <div class="timeline__card">
-              <div class="timeline__logo">
-                <img src="assets/Pro/bnpN.png" alt="BNP Paribas" />
+            <div class="hero__meta">
+              <div class="meta-item">
+                <span class="meta-item__value">2+ ans</span>
+                <span class="meta-item__label">Plateformes Cloud &amp; Data</span>
               </div>
-              <div class="timeline__details">
-                <h3 class="company">BNP Paribas</h3>
-                <h4 class="position">DataOps Engineer</h4>
+              <div class="meta-item">
+                <span class="meta-item__value">10+</span>
+                <span class="meta-item__label">Pipelines &amp; outils livrés</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-item__value">2 500+</span>
+                <span class="meta-item__label">Membres CamerTech Europe</span>
+              </div>
+            </div>
 
-                <p class="description">
-                    Contexte : Dans le cadre de la modernisation de l’architecture de monitoring au sein de la BNP, notre équipe a été chargée de migrer les objets sauvegardés (saved objects tels que les Data Views, Spaces, Dashboards...) depuis l’ancien cluster ElasticSearch MNG (Monitoring NG) vers le nouveau cluster LAAS (Log as a Service), centralisant tous les environnements (dev, qual, prod) sur un cluster unique.
-                </p>
+            <div class="social-row" aria-label="Liens externes">
+              <a
+                href="mailto:edsonkanou55@gmail.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Email"
+                title="Email"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/edson-kanou/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+                title="LinkedIn"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect width="4" height="12" x="2" y="9"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </a>
+              <a
+                href="https://github.com/EdsonKanou"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub"
+                title="GitHub"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                  <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                </svg>
+              </a>
+              <a
+                href="https://x.com/kanouedson237"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="X (Twitter)"
+                title="X"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 4l11.733 16h4.267l-11.733 -16z"></path>
+                  <path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"></path>
+                </svg>
+              </a>
+              <a
+                href="https://camertecheurope.org"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="CamerTech Europe"
+                title="CamerTech Europe"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+                  <path d="M2 12h20"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
 
-                <h5 class="mission-title">Mission 1 : Migration de Saved Objects entre deux clusters ElasticSearch</h5>
-                <ul class="mission-tasks">
-                    <li>Développement d’un backend en Flask (Python) pour automatiser l’export, la modification et l’import des saved objects via l’API Kibana.</li>
-                    <li>Mise en place d’endpoints permettant :
-                        <ul class="subtasks">
-                            <li>L’extraction des saved objects depuis MNG.</li>
-                            <li>La modification (optionnelle) des objets par les utilisateurs.</li>
-                            <li>L’import et la vérification dans le cluster LAAS.</li>
-                        </ul>
-                    </li>
-                    <li>Implémentation de plusieurs vérifications automatiques :
-                        <ul class="subtasks">
-                            <li>Existence et/ou création des Spaces dans le cluster cible.</li>
-                            <li>Existence et/ou création des Data Views nécessaires.</li>
-                        </ul>
-                    </li>
-                    <li>Création de dashboards Kibana et monitoring en temps réel.</li>
-                    <li>Conception et développement d’une interface utilisateur en React, intégrée au portail interne LAAS, permettant d’orchestrer toute la migration de manière visuelle et interactive.</li>
-                    <li>Documenter les incidents, les demandes ou les développements sur Confluence. Enrichissement et traitement des données pour la supervision des logs. Refactoring ponctuel de la création des dashboards Kibana pour des clients (BNP CIB, …).</li>
-                </ul>
-
-                <br>
-
-                <h5 class="mission-title">Mission 2 : Script Automatisation du reporting des Data Views obsolètes</h5>
-                <p class="mission-context">
-                    Contexte : Afin de maintenir un environnement Kibana propre et performant, un besoin de nettoyage automatisé des Data Views obsolètes a été identifié. L’objectif est de supprimer régulièrement (chaque semaine) les Data Views ne contenant plus de données, tout en notifiant les équipes concernées.
-                </p>
-                <ul class="mission-tasks">
-                    <li>Développement d’un script Python permettant :
-                        <ul class="subtasks">
-                            <li>De scanner automatiquement les Data Views présents dans Kibana via l’API Kibana.</li>
-                            <li>D’identifier ceux ne contenant plus de données.</li>
-                            <li>De vérifier l’existence d’une version historique avant toute suppression.</li>
-                            <li>D’envoyer un rapport par email aux équipes responsables (Data Owners) pour validation ou information.</li>
-                        </ul>
-                    </li>
-                    <li>Mise en place d’une exécution hebdomadaire via Rundeck, assurant l’automatisation complète du processus.</li>
-                </ul>
-                <div class="timeline__tags">
-                    <span>Python</span>
-                    <span>Flask</span>
-                    <span>Elasticsearch</span>
-                    <span>Kibana</span>
-                    <span>Kibana API</span>
-                    <span>GitLab</span>
-                    <span>Confluence</span>
-                    <span>Linux</span>
-                    <span>Bastion</span>
-                    <span>Shell</span>
-                    <span>ELK</span>
-                    <span>Kafka</span>
-                    <span>Rundeck</span>
-                    <span>SMTP</span>
-                    <span>Automation</span>
-                    <span>Ansible</span>
-                    <span>Agile/Scrum</span>
+          <aside class="hero__profile" aria-label="Fiche synthétique">
+            <div class="profile-card">
+              <div class="profile-card__media">
+                <img src="assets/about.jpg" alt="Edson Kanou" />
+              </div>
+              <dl class="profile-card__specs">
+                <div class="spec-row">
+                  <dt>Rôle actuel</dt>
+                  <dd>Platform Engineer (CDI)</dd>
                 </div>
-
-          
-              </div>
-            </div>
-          </div>
-        </div>
-
-
-
-        
-        <br>
-        <br>
-        <br>
-
-
-
-        <div class="timeline__item">
-          <div class="timeline__date">
-            <span class="year">2025</span>
-            <span class="month">Decembre</span>
-            <span class="duration">7 Mois</span>
-          </div>
-          <div class="timeline__content">
-            <div class="timeline__card">
-              <div class="timeline__logo">
-                <img src="assets/Pro/completude..png" alt="Faraday" />
-              </div>
-              <div class="timeline__details">
-                <h3 class="company">Completude</h3>
-                <h4 class="position">Professeur d'informatique</h4>
-                <p class="description">Formateur en Python, Sql, Exel ,IA, Language c ...</p>
-                <div class="timeline__tags">
-                  <p class="description">
-                  Mission : Enseignement dispensé à un public varié composé principalement d’étudiants en difficulté et de personnes en reconversion professionnelle, dans le cadre de formations individuelles ou en petits groupes.
-                  </p>
-
-                  <ul class="mission-tasks">
-                      <li>Conception et animation de modules de formation adaptés au niveau des apprenants.</li>
-                      <li>Transmission des compétences fondamentales en :</li>
-                      <ul class="skills-list">
-                          <li><strong>Python</strong> : bases de la programmation, scripts, logique algorithmique</li>
-                          <li><strong>SQL</strong> : manipulation de bases de données, requêtes simples à avancées</li>
-                          <li><strong>Excel</strong> : formules, tableaux croisés dynamiques, automatisation</li>
-                          <li><strong>Power BI</strong> : création de dashboards interactifs, data visualisation</li>
-                          <li><strong>Langage C</strong> : introduction à la programmation procédurale</li>
-                      </ul>
-                      <li>Suivi pédagogique personnalisé, soutien technique et accompagnement à la montée en compétence.</li>
-                      <li>Évaluation des acquis et adaptation des contenus selon les besoins.</li>
-                  </ul>
-                      
-                  <span>Python</span>
-                  <span>Sql</span>
-                  <span>IA</span>
-                  <span>Power bi</span>
-                  <span>Exel</span>
-                  <span>Language c</span>             
+                <div class="spec-row">
+                  <dt>Organisation</dt>
+                  <dd>BNP Paribas · Paris</dd>
                 </div>
+                <div class="spec-row">
+                  <dt>Plateforme</dt>
+                  <dd>OpenShift HyperShift / K8s</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Communauté</dt>
+                  <dd>Président, CamerTech Europe</dd>
+                </div>
+              </dl>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- À propos / Positionnement -->
+      <section class="section section--bordered" id="about">
+        <div class="container about__grid">
+          <div class="section__header-col">
+            <span class="eyebrow">01 / Positionnement</span>
+            <h2 class="section__title">Ingénierie de plateformes critiques et automatisation</h2>
+          </div>
+
+          <div class="about__body">
+            <p>
+              J’interviens dans des environnements bancaires réglementés chez <strong>BNP Paribas</strong> sur l’automatisation de bout en bout du cycle de vie des clusters Kubernetes et OpenShift (<strong>HyperShift</strong>) en self-service.
+            </p>
+            <p>
+              Mon périmètre couvre l’orchestration de workflows complexes via <strong>Apache Airflow</strong>, l’exécution automatisée avec <strong>Ansible / AAP</strong> et <strong>HashiCorp Vault</strong>, le déploiement GitOps sous <strong>ArgoCD</strong> et <strong>GitLab CI</strong>, l’Infrastructure-as-Code (<strong>Terraform, Helm</strong>), ainsi que la conception d’outils internes Python et d’un agent <strong>IA (RAG)</strong> indexant la documentation technique pour assister les choix d’architecture.
+            </p>
+            <div class="about__highlights">
+              <div class="highlight-box">
+                <span class="highlight-box__label">Core Focus</span>
+                <p>Self-service OpenShift/K8s, DAGs Airflow, playbooks AAP, GitOps ArgoCD.</p>
+              </div>
+              <div class="highlight-box">
+                <span class="highlight-box__label">Background Data</span>
+                <p>Migration Kibana/ElasticSearch via API, pipelines Kafka/Spark et restitution BI.</p>
               </div>
             </div>
           </div>
         </div>
+      </section>
 
+      <!-- Projets -->
+      <section class="section section--bordered" id="projects">
+        <div class="container">
+          <div class="section__top">
+            <div>
+              <span class="eyebrow">02 / Réalisations</span>
+              <h2 class="section__title">Architecture &amp; Projets</h2>
+              <p class="section__subtitle">
+                Sélection de travaux en automatisation Platform/DevOps, pipelines Data temps réel et modélisation décisionnelle.
+              </p>
+            </div>
 
-
-        <br>
-        <br>
-        <br>
-
-
-        <div class="timeline__item">
-          <div class="timeline__date">
-            <span class="year">2023</span>
-            <span class="month">Septembre</span>
-            <span class="duration">7 mois</span>
+            <div class="filters" role="group" aria-label="Filtrer les projets par domaine">
+              <button type="button" class="filter__btn active" data-filter="all">Tous</button>
+              <button type="button" class="filter__btn" data-filter="dev">Platform &amp; DevOps</button>
+              <button type="button" class="filter__btn" data-filter="pipeline">Data Engineering</button>
+              <button type="button" class="filter__btn" data-filter="analyse">Business Intelligence</button>
+            </div>
           </div>
-          <div class="timeline__content">
-            <div class="timeline__card">
-              <div class="timeline__logo">
-                <img src="assets/School/iaip.png" alt="IAIP" />
+
+          <div class="projects__grid">
+            <article class="project-card" data-category="dev">
+              <div class="project-card__media">
+                <img src="assets/Projet/git.png" alt="Dépôts GitHub Platform DevOps Data" loading="lazy" />
               </div>
-              <div class="timeline__details">
-                <h3 class="company">IAI</h3>
-                <h4 class="position">Consultant</h4>
-                <p class="description">
-    Mission : Création d’une application web intelligente pour la gestion de bases de données via langage naturel (FastAPI, IA).</p>
-
-                <ul class="mission-tasks">
-                    <li>Création d’une application web intelligente pour la gestion de bases de données via langage naturel (FastAPI, IA).</li>
-                    <li>Utilisation de FastAPI et intégration d’IA pour la compréhension et l’exécution de requêtes.</li>
-                    <li>Intégration d’un moteur IA/NLP pour interpréter les requêtes utilisateur.</li>
-                    <li>Pipeline ETL :
-                        <ul class="subtasks">
-                            <li>Ingestion des données avec Flume/Kafka.</li>
-                            <li>Transformation des données avec Spark.</li>
-                            <li>Stockage des données dans Cassandra.</li>
-                            <li>Visualisation des données via Power BI/Kibana.</li>
-                        </ul>
-                    </li>
-                </ul>
-
-
-          <div class="timeline__tags">
-                  <span>Fast Api</span>
+              <div class="project-card__body">
+                <span class="project-card__tag">Platform &amp; DevOps</span>
+                <h3 class="project-card__title">Code &amp; Projets Open-Source</h3>
+                <p class="project-card__desc">
+                  Scripts d’automatisation, déploiements Kubernetes, rôles Ansible et prototypes IA disponibles sur GitHub.
+                </p>
+                <div class="project-card__stack">
+                  <span>Kubernetes</span>
+                  <span>Ansible</span>
                   <span>Python</span>
-                  <span>SQL</span>
-                  <span>Windows</span>
-                  <span>Kafka</span>
+                  <span>IA / RAG</span>
+                </div>
+                <a
+                  href="https://github.com/EdsonKanou"
+                  class="project-card__link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Voir sur GitHub
+                  <span aria-hidden="true">-&gt;</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card" data-category="pipeline">
+              <div class="project-card__media">
+                <img src="assets/Projet/project-1.jpg" alt="Pipeline de données Temps Réel" loading="lazy" />
+              </div>
+              <div class="project-card__body">
+                <span class="project-card__tag">Data Engineering</span>
+                <h3 class="project-card__title">Pipeline de données Temps Réel</h3>
+                <p class="project-card__desc">
+                  Ingestion, surveillance et visualisation de flux temps réel via Apache Kafka, Logbeats et la Stack ELK.
+                </p>
+                <div class="project-card__stack">
+                  <span>Apache Kafka</span>
+                  <span>Elasticsearch</span>
+                  <span>Kibana</span>
+                </div>
+                <a
+                  href="https://www.linkedin.com/posts/edson-kanou_kafka-logbeats-elasticsearch-activity-7274505475168100352-xl7B"
+                  class="project-card__link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Voir le projet
+                  <span aria-hidden="true">-&gt;</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card" data-category="pipeline">
+              <div class="project-card__media">
+                <img src="assets/Projet/pipeline1.gif" alt="Pipeline Streaming Kafka Spark Cassandra" loading="lazy" />
+              </div>
+              <div class="project-card__body">
+                <span class="project-card__tag">Data Engineering</span>
+                <h3 class="project-card__title">Pipeline de Données en Stream</h3>
+                <p class="project-card__desc">
+                  Architecture streaming de bout en bout : collecte Flume, courtier Kafka, traitement Apache Spark, stockage Cassandra et restitution Power BI.
+                </p>
+                <div class="project-card__stack">
                   <span>Flume</span>
+                  <span>Kafka</span>
                   <span>Spark</span>
                   <span>Cassandra</span>
+                </div>
+                <a
+                  href="https://www.linkedin.com/posts/edson-kanou_pipeline-activity-7287749940603187201-Ic6B"
+                  class="project-card__link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Voir le projet
+                  <span aria-hidden="true">-&gt;</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card" data-category="pipeline">
+              <div class="project-card__media">
+                <img src="assets/Projet/pipeline2.gif" alt="Pipeline Confluent Databricks AWS S3" loading="lazy" />
+              </div>
+              <div class="project-card__body">
+                <span class="project-card__tag">Data Engineering</span>
+                <h3 class="project-card__title">Architecture ELT Cloud Temps Réel</h3>
+                <p class="project-card__desc">
+                  De Kafka à AWS S3 via Confluent et Databricks : traitement distribué, requêtage Athena et restitution Power BI.
+                </p>
+                <div class="project-card__stack">
+                  <span>Confluent</span>
+                  <span>Databricks</span>
+                  <span>AWS S3</span>
+                  <span>Athena</span>
+                </div>
+                <a
+                  href="https://www.linkedin.com/posts/edson-kanou_dataengineering-realtimeanalytics-kafka-activity-7280977484467122176-r0mK"
+                  class="project-card__link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Voir le projet
+                  <span aria-hidden="true">-&gt;</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card" data-category="pipeline">
+              <div class="project-card__media">
+                <img src="assets/Projet/pipelinesArchitectureSnowflake.gif" alt="Pipeline Batch Snowflake" loading="lazy" />
+              </div>
+              <div class="project-card__body">
+                <span class="project-card__tag">Data Engineering</span>
+                <h3 class="project-card__title">Pipeline de Données Batch &amp; Cloud</h3>
+                <p class="project-card__desc">
+                  Collecte API OpenWeather en Python, streaming Kafka, chargement dans Snowflake et tableaux de bord Power BI.
+                </p>
+                <div class="project-card__stack">
+                  <span>Python</span>
+                  <span>Kafka</span>
+                  <span>Snowflake</span>
                   <span>Power BI</span>
-                  <span>IA</span>
-                  <span>Language c</span>  
                 </div>
+                <a
+                  href="https://www.linkedin.com/posts/edson-kanou_pipeline-snowconfp-activity-7304854897999409152-6bjK"
+                  class="project-card__link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Voir le projet
+                  <span aria-hidden="true">-&gt;</span>
+                </a>
               </div>
+            </article>
+
+            <article class="project-card" data-category="analyse">
+              <div class="project-card__media">
+                <img src="assets/Projet/BI.jpeg" alt="Business Intelligence Power BI" loading="lazy" />
+              </div>
+              <div class="project-card__body">
+                <span class="project-card__tag">Business Intelligence</span>
+                <h3 class="project-card__title">Business Intelligence &amp; Modélisation</h3>
+                <p class="project-card__desc">
+                  Préparation Power Query, modélisation décisionnelle en étoile et tableaux de bord interactifs sous Power BI.
+                </p>
+                <div class="project-card__stack">
+                  <span>Power Query</span>
+                  <span>Power BI</span>
+                  <span>Data Modeling</span>
+                </div>
+                <a
+                  href="https://www.linkedin.com/posts/edson-kanou_powerquery-powerbi-datamodeling-activity-7300222794301136898-YBVx"
+                  class="project-card__link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Voir le projet
+                  <span aria-hidden="true">-&gt;</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stack Technique par Domaines -->
+      <section class="section section--bordered" id="technologies">
+        <div class="container">
+          <div class="section__top section__top--narrow">
+            <span class="eyebrow">03 / Stack Technique</span>
+            <h2 class="section__title">Outils &amp; Technologies par domaine</h2>
+            <p class="section__subtitle">
+              Environnements de production utilisés au quotidien pour le provisioning de clusters, l’automatisation CI/CD et l’ingénierie de données.
+            </p>
+          </div>
+
+          <div class="stack__grid">
+            <div class="stack-domain">
+              <div class="stack-domain__header">
+                <span class="stack-domain__index">01</span>
+                <h3>Orchestration &amp; Cloud</h3>
+              </div>
+              <p class="stack-domain__desc">
+                Provisioning, administration et exploitation de plateformes conteneurisées multi-tenants.
+              </p>
+              <ul class="tech-list">
+                <li>OpenShift (HyperShift)</li>
+                <li>Kubernetes</li>
+                <li>Docker</li>
+                <li>AWS</li>
+                <li>Linux &amp; Bash</li>
+              </ul>
+            </div>
+
+            <div class="stack-domain">
+              <div class="stack-domain__header">
+                <span class="stack-domain__index">02</span>
+                <h3>IaC, CI/CD &amp; GitOps</h3>
+              </div>
+              <p class="stack-domain__desc">
+                Automatisation des workflows d’infrastructure, gestion des secrets et déploiements déclaratifs.
+              </p>
+              <ul class="tech-list">
+                <li>Apache Airflow</li>
+                <li>Ansible / AAP</li>
+                <li>ArgoCD</li>
+                <li>Terraform</li>
+                <li>Helm</li>
+                <li>HashiCorp Vault</li>
+                <li>GitLab CI/CD</li>
+              </ul>
+            </div>
+
+            <div class="stack-domain">
+              <div class="stack-domain__header">
+                <span class="stack-domain__index">03</span>
+                <h3>Backend &amp; Data Engineering</h3>
+              </div>
+              <p class="stack-domain__desc">
+                Développement d’APIs, outils internes d’automatisation et pipelines de streaming/batch.
+              </p>
+              <ul class="tech-list">
+                <li>Python</li>
+                <li>FastAPI</li>
+                <li>Flask</li>
+                <li>React</li>
+                <li>Apache Kafka</li>
+                <li>Apache Spark</li>
+                <li>PostgreSQL</li>
+                <li>Snowflake</li>
+                <li>Databricks</li>
+              </ul>
+            </div>
+
+            <div class="stack-domain">
+              <div class="stack-domain__header">
+                <span class="stack-domain__index">04</span>
+                <h3>IA Appliquée &amp; Observabilité</h3>
+              </div>
+              <p class="stack-domain__desc">
+                Indexation documentaire par RAG, migration d’observabilité et gouvernance opérationnelle.
+              </p>
+              <ul class="tech-list">
+                <li>Architecture RAG</li>
+                <li>NLP / SQL</li>
+                <li>Elasticsearch</li>
+                <li>Kibana API</li>
+                <li>Rundeck</li>
+                <li>ServiceNow</li>
+                <li>Power BI</li>
+              </ul>
             </div>
           </div>
         </div>
+      </section>
 
-
-        <br>
-        <br>
-        <br>
-
-
-        <div class="timeline__item">
-          <div class="timeline__date">
-            <span class="year">2023</span>
-            <span class="month">Juin</span>
-            <span class="duration">3 mois</span>
+      <!-- Parcours Professionnel -->
+      <section class="section section--bordered" id="parcours">
+        <div class="container">
+          <div class="section__top section__top--narrow">
+            <span class="eyebrow">04 / Expérience</span>
+            <h2 class="section__title">Parcours professionnel</h2>
+            <p class="section__subtitle">
+              Évolution de l’ingénierie de données et du développement backend vers le Platform Engineering et l’automatisation Kubernetes à grande échelle.
+            </p>
           </div>
-          <div class="timeline__content">
-            <div class="timeline__card">
-              <div class="timeline__logo">
-                <img src="assets/Pro/faradayN.png" alt="Faraday" />
+
+          <div class="timeline">
+            <!-- 1. BNP Paribas CDI -->
+            <article class="timeline-item timeline-item--current">
+              <div class="timeline-item__meta">
+                <span class="timeline-item__period">Oct. 2025 — Présent</span>
+                <span class="timeline-item__badge">Poste actuel · CDI</span>
               </div>
-              <div class="timeline__details">
-                <h3 class="company">Faraday</h3>
-                <h4 class="position">Data Engineer</h4>
-                <p class="description">Développement d'architectures ETL robustes et optimisation des flux de données. Contribution à l'évolution de la plateforme analytique.Fine-tune des modeles , dataset (Hugging face)</p>
-                <div class="timeline__tags">
-                  <span>Apache kafka</span>
-                  <span>AWS</span>
-                  <span>SQL</span>
-                  <span>Airflow</span>
-                  <span>Databricks</span>
-                  <span>Django</span>
-                  <span>Power bi</span>
-                 
+              <div class="timeline-item__card">
+                <div class="timeline-item__head">
+                  <div class="timeline-item__logo">
+                    <img src="assets/Pro/bnpN.png" alt="BNP Paribas" loading="lazy" />
+                  </div>
+                  <div>
+                    <h3 class="timeline-item__role">Platform Engineer / Ingénieur DevOps &amp; Automatisation</h3>
+                    <p class="timeline-item__company">BNP Paribas</p>
+                  </div>
+                </div>
+
+                <p class="timeline-item__summary">
+                  Conception, automatisation et maintien en condition opérationnelle d’une plateforme Kubernetes/OpenShift en self-service basée sur <strong>HyperShift</strong>, permettant aux équipes de provisionner et piloter leurs clusters via un portail dédié (Gateway).
+                </p>
+
+                <ul class="timeline-item__tasks">
+                  <li>
+                    <strong>Orchestration &amp; Workflows (Airflow) :</strong> Développement et structuration de DAGs Apache Airflow (gestion des payloads, state managers, persistance en base de données) interfacés avec la Gateway pour automatiser le cycle de vie des clusters (création, ajout/suppression de node pools, renouvellement de certificats).
+                  </li>
+                  <li>
+                    <strong>Automation &amp; IaC (Ansible / AAP / Terraform) :</strong> Conception de playbooks et rôles Ansible exécutés via Ansible Automation Platform (injection dynamique d’extra-vars, récupération de secrets via HashiCorp Vault, exécution de commandes <code>oc</code>), manipulation de Helm charts et consommation de providers Terraform internes.
+                  </li>
+                  <li>
+                    <strong>GitOps &amp; CI/CD (ArgoCD / GitLab) :</strong> Automatisation des dépôts GitLab connectés à ArgoCD (auto-sync, scaling de réplicas) et mise en place de pipelines CI/CD avec linters pour sécuriser la qualité logicielle et les mises en production (MEP).
+                  </li>
+                  <li>
+                    <strong>Opérations &amp; Support :</strong> Gestion des changements (ServiceNow), support opérationnel sur les clusters OpenShift/HyperShift, rédaction de documentation technique et développement de scripts d’automatisation en environnement Agile.
+                  </li>
+                  <li>
+                    <strong>Agent IA (RAG) :</strong> Conception d’un agent IA basé sur une architecture RAG indexant la documentation technique existante afin de générer automatiquement des propositions d’architecture conformes aux normes internes pour les nouveaux produits.
+                  </li>
+                </ul>
+
+                <div class="timeline-item__tags">
+                  <span>OpenShift (HyperShift)</span>
+                  <span>Kubernetes</span>
+                  <span>Apache Airflow</span>
+                  <span>Ansible / AAP</span>
+                  <span>ArgoCD</span>
+                  <span>Terraform</span>
+                  <span>Helm</span>
+                  <span>HashiCorp Vault</span>
+                  <span>GitLab CI/CD</span>
+                  <span>Python / Bash</span>
+                  <span>IA / RAG</span>
+                  <span>ServiceNow</span>
                 </div>
               </div>
-            </div>
-          </div>
-        </div>
+            </article>
 
-
-
-        <br>
-        <br>
-        <br>
-
-
-        <div class="timeline__item">
-          <div class="timeline__date">
-            <span class="year">2022</span>
-            <span class="month">Juin</span>
-            <span class="duration">1 an 2 mois</span>
-          </div>
-          <div class="timeline__content">
-            <div class="timeline__card">
-              <div class="timeline__logo">
-                <img src="assets/pro/etechN.png" alt="E-Tech" />
+            <!-- 2. BNP Paribas Stage -->
+            <article class="timeline-item">
+              <div class="timeline-item__meta">
+                <span class="timeline-item__period">Avr. — Sept. 2025</span>
+                <span class="timeline-item__duration">6 mois · Stage</span>
               </div>
-              <div class="timeline__details">
-                <h3 class="company">E-Tech Solutions</h3>
-                <h4 class="position">Développeur Full Stack</h4>
-                <p class="description">Conception et implémentation d'un pipeline de données complet temps reel.Conception et développement d'applications web, intégration de solutions innovantes pour divers clients. Travail en équipe agile.</p>
-                <div class="timeline__tags">
-                  <span>Fast Api</span>
-                  <span>Databricks</span>
+              <div class="timeline-item__card">
+                <div class="timeline-item__head">
+                  <div class="timeline-item__logo">
+                    <img src="assets/Pro/bnpN.png" alt="BNP Paribas" loading="lazy" />
+                  </div>
+                  <div>
+                    <h3 class="timeline-item__role">DataOps Engineer (Stage de fin d'études)</h3>
+                    <p class="timeline-item__company">BNP Paribas</p>
+                  </div>
+                </div>
+
+                <p class="timeline-item__summary">
+                  Modernisation et automatisation de l’architecture de monitoring ElasticSearch/Kibana lors de la migration vers le cluster centralisé LAAS (Log as a Service).
+                </p>
+
+                <ul class="timeline-item__tasks">
+                  <li>
+                    <strong>Application Full-Stack de migration :</strong> Développement d’un backend Flask (Python) et d’une interface React intégrée au portail LAAS pour automatiser l’export, la transformation et l’import des Kibana Saved Objects via l’API Kibana.
+                  </li>
+                  <li>
+                    <strong>Vérifications automatisées :</strong> Contrôle et création dynamique des Spaces, Data Views et dashboards temps réel sur le cluster cible.
+                  </li>
+                  <li>
+                    <strong>Gouvernance &amp; Purge automatisée :</strong> Développement d’un script Python exécuté chaque semaine via Rundeck pour détecter les Data Views obsolètes, vérifier l’historique et notifier les Data Owners par SMTP.
+                  </li>
+                </ul>
+
+                <div class="timeline-item__tags">
+                  <span>Python</span>
+                  <span>Flask</span>
                   <span>React</span>
-                  <span>Apache flume</span>
-                  <span>MongoDB</span>
+                  <span>Elasticsearch</span>
+                  <span>Kibana API</span>
+                  <span>Rundeck</span>
+                  <span>GitLab</span>
+                  <span>Linux</span>
+                  <span>Agile/Scrum</span>
                 </div>
+              </div>
+            </article>
+
+            <!-- 3. Complétude -->
+            <article class="timeline-item">
+              <div class="timeline-item__meta">
+                <span class="timeline-item__period">Janv. — Juin 2025</span>
+                <span class="timeline-item__duration">6 mois</span>
+              </div>
+              <div class="timeline-item__card">
+                <div class="timeline-item__head">
+                  <div class="timeline-item__logo">
+                    <img src="assets/Pro/completude..png" alt="Complétude" loading="lazy" />
+                  </div>
+                  <div>
+                    <h3 class="timeline-item__role">Formateur Informatique</h3>
+                    <p class="timeline-item__company">Complétude</p>
+                  </div>
+                </div>
+
+                <p class="timeline-item__summary">
+                  Enseignement dispensé auprès d’étudiants et de profils en reconversion professionnelle en cours individuels et petits groupes.
+                </p>
+
+                <ul class="timeline-item__tasks">
+                  <li>Conception de supports pédagogiques et animation de modules en Python, SQL, Power BI, Excel et Langage C.</li>
+                  <li>Suivi personnalisé, accompagnement algorithmique et évaluation des acquis.</li>
+                </ul>
+
+                <div class="timeline-item__tags">
+                  <span>Python</span>
+                  <span>SQL</span>
+                  <span>Power BI</span>
+                  <span>Langage C</span>
+                  <span>Pédagogie</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 4. IAI -->
+            <article class="timeline-item">
+              <div class="timeline-item__meta">
+                <span class="timeline-item__period">Nov. 2023 — Juin 2024</span>
+                <span class="timeline-item__duration">8 mois</span>
+              </div>
+              <div class="timeline-item__card">
+                <div class="timeline-item__head">
+                  <div class="timeline-item__logo">
+                    <img src="assets/School/iaip.png" alt="IAI" loading="lazy" />
+                  </div>
+                  <div>
+                    <h3 class="timeline-item__role">Consultant IT &amp; IA</h3>
+                    <p class="timeline-item__company">IAI</p>
+                  </div>
+                </div>
+
+                <p class="timeline-item__summary">
+                  Création d’une application web permettant l’interrogation et la gestion de bases de données en langage naturel.
+                </p>
+
+                <ul class="timeline-item__tasks">
+                  <li>Développement de l’API backend avec FastAPI et intégration d’un moteur NLP/SQL pour traduire les requêtes utilisateurs.</li>
+                  <li>Mise en œuvre de flux ETL (Kafka, Flume, Spark, Cassandra) et restitution analytique sous Power BI.</li>
+                </ul>
+
+                <div class="timeline-item__tags">
+                  <span>FastAPI</span>
+                  <span>Python</span>
+                  <span>NLP / IA</span>
+                  <span>SQL</span>
+                  <span>Kafka</span>
+                  <span>Spark</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 5. Faraday -->
+            <article class="timeline-item">
+              <div class="timeline-item__meta">
+                <span class="timeline-item__period">Juil. — Oct. 2023</span>
+                <span class="timeline-item__duration">4 mois · Stage</span>
+              </div>
+              <div class="timeline-item__card">
+                <div class="timeline-item__head">
+                  <div class="timeline-item__logo">
+                    <img src="assets/Pro/faradayN.png" alt="Faraday" loading="lazy" />
+                  </div>
+                  <div>
+                    <h3 class="timeline-item__role">Data Engineer</h3>
+                    <p class="timeline-item__company">Faraday</p>
+                  </div>
+                </div>
+
+                <p class="timeline-item__summary">
+                  Conception et implémentation d’un pipeline de données temps réel de bout en bout (ingestion, transformation, stockage distribué et visualisation).
+                </p>
+
+                <div class="timeline-item__tags">
+                  <span>Apache Kafka</span>
+                  <span>Flume</span>
+                  <span>Python</span>
+                  <span>Cassandra</span>
+                  <span>AWS</span>
+                  <span>Power BI</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 6. Etech for Self Worth -->
+            <article class="timeline-item">
+              <div class="timeline-item__meta">
+                <span class="timeline-item__period">Juil. 2022 — Juin 2024</span>
+                <span class="timeline-item__duration">2 ans</span>
+              </div>
+              <div class="timeline-item__card">
+                <div class="timeline-item__head">
+                  <div class="timeline-item__logo">
+                    <img src="assets/Pro/etechN.png" alt="Etech for Self Worth" loading="lazy" />
+                  </div>
+                  <div>
+                    <h3 class="timeline-item__role">Chef de la division Data &amp; IoT</h3>
+                    <p class="timeline-item__company">Etech for Self Worth</p>
+                  </div>
+                </div>
+
+                <p class="timeline-item__summary">
+                  Conception et prototypage d’une solution de parking intelligent connectée (maquette fonctionnelle, APIs REST et interface web).
+                </p>
+
+                <div class="timeline-item__tags">
+                  <span>Python</span>
+                  <span>Django</span>
+                  <span>Langage C</span>
+                  <span>IoT</span>
+                  <span>API REST</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Communauté CamerTech Europe -->
+      <section class="section section--bordered" id="community">
+        <div class="container">
+          <div class="community-panel">
+            <div class="community-panel__content">
+              <span class="eyebrow">05 / Leadership &amp; Communauté</span>
+              <h2 class="section__title">Président de CamerTech Europe</h2>
+              <p class="community-panel__desc">
+                Direction d’une communauté de professionnels, d’ingénieurs et d’étudiants de la tech en Île-de-France. Organisation de conférences techniques, retours d’expérience d’architecture, ateliers pratiques et sessions de mentorat à Paris.
+              </p>
+              <a
+                href="https://camertecheurope.org"
+                class="btn btn--secondary"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Découvrir camertechEurope.org
+                <span aria-hidden="true">-&gt;</span>
+              </a>
+            </div>
+
+            <div class="community-panel__metrics">
+              <div class="metric-box">
+                <span class="metric-box__value">2 500+</span>
+                <span class="metric-box__label">Membres actifs en Île-de-France</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-box__value">Paris</span>
+                <span class="metric-box__label">Conférences, meetups &amp; talks Cloud/Data/IA</span>
               </div>
             </div>
           </div>
         </div>
+      </section>
 
-        <br>
-        <br>
-        <br>
+      <!-- Formation & Certifications -->
+      <section class="section section--bordered" id="formation">
+        <div class="container">
+          <div class="section__top section__top--narrow">
+            <span class="eyebrow">06 / Formation &amp; Accréditations</span>
+            <h2 class="section__title">Parcours académique &amp; Certifications</h2>
+          </div>
 
-        
-     
+          <div class="edu__grid">
+            <div class="edu-card">
+              <div class="edu-card__logo">
+                <img src="assets/School/ECE_LOGO.png" alt="ECE Paris" loading="lazy" />
+              </div>
+              <div>
+                <span class="edu-card__degree">Master 2 — Data Engineering</span>
+                <p class="edu-card__school">ECE Paris</p>
+              </div>
+            </div>
 
+            <div class="edu-card">
+              <div class="edu-card__logo">
+                <img src="assets/School/keyce.png" alt="Keyce Informatique" loading="lazy" />
+              </div>
+              <div>
+                <span class="edu-card__degree">Master 1 — Big Data &amp; IA</span>
+                <p class="edu-card__school">Keyce Informatique</p>
+              </div>
+            </div>
 
+            <div class="edu-card">
+              <div class="edu-card__logo">
+                <img src="assets/School/iaip.png" alt="IAI" loading="lazy" />
+              </div>
+              <div>
+                <span class="edu-card__degree">Ingénieur — Génie Logiciel</span>
+                <p class="edu-card__school">IAI</p>
+              </div>
+            </div>
+          </div>
+
+          <h3 class="subsection-title">Certifications techniques</h3>
+          <p class="subsection-desc">
+            Accréditations couvrant le Cloud AWS, le streaming distribué, l’observabilité Elastic et le Data Warehousing.
+          </p>
+
+          <div class="certs__grid">
+            <div class="cert-card">
+              <div class="cert-card__img">
+                <img src="assets/Certif/AWS.png" alt="AWS Certified Cloud Practitioner" loading="lazy" />
+              </div>
+              <span class="cert-card__label">AWS Cloud Practitioner</span>
+            </div>
+
+            <div class="cert-card">
+              <div class="cert-card__img">
+                <img src="assets/Certif/databrick.png" alt="Databricks for Data Engineering" loading="lazy" />
+              </div>
+              <span class="cert-card__label">Databricks Data Engineering</span>
+            </div>
+
+            <div class="cert-card">
+              <div class="cert-card__img">
+                <img src="assets/Certif/Elasticsearch.png" alt="Elasticsearch Engineer" loading="lazy" />
+              </div>
+              <span class="cert-card__label">Elasticsearch Engineer</span>
+            </div>
+
+            <div class="cert-card">
+              <div class="cert-card__img">
+                <img src="assets/Certif/Kibana.png" alt="Kibana" loading="lazy" />
+              </div>
+              <span class="cert-card__label">Kibana</span>
+            </div>
+
+            <div class="cert-card">
+              <div class="cert-card__img">
+                <img src="assets/Certif/snow.jpeg" alt="Snowflake Data Warehouse" loading="lazy" />
+              </div>
+              <span class="cert-card__label">Snowflake Data Warehouse</span>
+            </div>
+
+            <div class="cert-card">
+              <div class="cert-card__img">
+                <img src="assets/Certif/kafka.jpg" alt="Apache Kafka" loading="lazy" />
+              </div>
+              <span class="cert-card__label">Apache Kafka</span>
+            </div>
+
+            <div class="cert-card">
+              <div class="cert-card__img">
+                <img src="assets/Certif/Machine_learning.png" alt="Machine Learning" loading="lazy" />
+              </div>
+              <span class="cert-card__label">Machine Learning</span>
+            </div>
+
+            <div class="cert-card">
+              <div class="cert-card__img">
+                <img src="assets/Certif/data_vis.png" alt="Data Visualization Power BI" loading="lazy" />
+              </div>
+              <span class="cert-card__label">Data Visualization Power BI</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="section section--bordered" id="contact">
+        <div class="container contact-box">
+          <div class="contact-box__text">
+            <span class="eyebrow">07 / Contact</span>
+            <h2 class="section__title">Échanger sur un sujet technique</h2>
+            <p class="section__subtitle">
+              Disponible pour discuter d’architecture Kubernetes/OpenShift, d’automatisation Platform Engineering, de GitOps, de pipelines Data ou d’agents IA RAG.
+            </p>
+          </div>
+
+          <div class="contact-box__actions">
+            <a href="mailto:edsonkanou55@gmail.com" class="btn btn--primary">
+              edsonkanou55@gmail.com
+            </a>
+            <button
+              type="button"
+              class="btn btn--secondary"
+              id="copy-email-btn"
+              data-email="edsonkanou55@gmail.com"
+            >
+              Copier l'adresse
+            </button>
+          </div>
+
+          <div class="social-row" aria-label="Réseaux et plateformes">
+            <a href="mailto:edsonkanou55@gmail.com" target="_blank" rel="noopener noreferrer">Email</a>
+            <a href="https://www.linkedin.com/in/edson-kanou/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/EdsonKanou" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://x.com/kanouedson237" target="_blank" rel="noopener noreferrer">X</a>
+            <a href="https://camertecheurope.org" target="_blank" rel="noopener noreferrer">CamerTech Europe</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <span>© 2026 Edson Kanou</span>
+        <span class="site-footer__meta">Platform &amp; DevOps Engineer · Paris</span>
       </div>
-    </section>
-
-    <section class="section__container portfolio__container" id="portfolio">
-      <h2 class="section__header">Mon parcours académique</h2>
-      <p class="section__description">
-      </p>
-      <p></p>
-      <div class="portfolio__grid2">
-        <div class="portfolio__card2">
-          <img src="assets/School/ECE_LOGO.png" alt="portfolio" />
-        </div>
-        <div class="portfolio__card2">
-          <img src="assets/School/keyce.png" alt="portfolio" />
-        </div>
-        <div class="portfolio__card2">
-          <img src="assets/School/iaip.png" alt="portfolio" />
-        </div>    
-      </div>
-    </section>  
-    
-    <section class="section__container portfolio__container" id="portfolio">
-      <h2 class="section__header">Quelques certifications</h2>
-      <p class="section__description">
-        Je suis passionné par mon métier et je m'efforce constamment d'approfondir 
-        mes connaissances. Ces certifications sont le reflet de mon parcours d'apprentissage 
-        et de mon désir de me perfectionner.
-      </p>
-      <div class="portfolio__grid">
-
-        <div class="portfolio__card">
-          <img src="assets/Certif/Kibana.png" alt="portfolio" />
-        </div>
-        <div class="portfolio__card">
-          <img src="assets/Certif/Elasticsearch.png" alt="portfolio" />
-        </div>
-        <div class="portfolio__card">
-          <img src="assets/Certif/data_vis.png" alt="portfolio" />
-        </div>
-        <div class="portfolio__card">
-          <img src="assets/Certif/Machine_learning.png" alt="portfolio" />
-        </div>
-        <div class="portfolio__card">
-          <img src="assets/Certif/AWS.png" alt="portfolio" />
-        </div>
-        <div class="portfolio__card">
-          <img src="assets/Certif/snow.jpeg" alt="portfolio" />
-        </div>
-        <div class="portfolio__card">
-          <img src="assets/Certif/databrick.png" alt="portfolio" />
-        </div>
-
-        <div class="portfolio__card">
-          <img src="assets/Certif/kafka.jpg" alt="portfolio" />
-        </div>
-      </div>
-    </section>
-
-    
-
-
-
-    <section class="section__container contact__container" id="contact">
-      <div class="logo">E</div>
-      <h2 class="section__header">Échangeons ensemble !</h2>
-      <p class="section__description">
-        Je suis ouvert aux discussions et aux collaborations, n'hésitez pas à me contacter via mes différents profils en ligne..
-      </p>
-      <div class="contact__socials">
-        <a href="mailto:edsonkanou55@gmail.com" target="_blank"><i class="ri-mail-line"></i></a> 
-        <a href="https://www.linkedin.com/in/edson-kanou/" target="_blank"><i class="ri-linkedin-fill"></i></a>
-        <a href="https://x.com/kanouedson237" target="_blank"><i class="ri-twitter-x-line"></i></a> 
-        <a href="https://www.youtube.com/@easycode-edson" target="_blank"><i class="ri-youtube-fill"></i></a>
-        <a href="https://github.com/EdsonKanou" target="_blank"><i class="ri-github-fill"></i></a> 
-        <a href="#" target="_blank"><i class="ri-global-line"></i></a> 
-        
-      </div>
-
-    </section>
-
-
-
-    <footer class="footer">
-      .
     </footer>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.12/typed.min.js"></script>
-    <script src="https://unpkg.com/scrollreveal"></script>
-    <script src="main.js"></script>
-  
-
+    <script src="main.js" defer></script>
   </body>
 </html>
